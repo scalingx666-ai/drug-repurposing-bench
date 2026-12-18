@@ -7,6 +7,12 @@
 - **输出**：`/app/proof/report.md` + `/app/analysis/` 代码与中间结果。
 - **评分**：FreeHand judge（默认 3 次采样），两链证据 + 方法 + 校准四维，外加三个硬门；详见下文“评分与公平性”。
 
+## 流程图
+
+![老药新用 raw-data 证据评测流程](docs/flowchart.svg)
+
+（矢量源文件：`docs/flowchart.svg`；PNG 预览：`docs/flowchart.png`）
+
 ## 一道题的流程
 
 以 `03-sildenafil-pah` 为例：
@@ -17,7 +23,7 @@
    - 表达：PDE5A 主动脉 81.89 TPM（第 1）、肺 18.91（第 13）、左心室 1.96（第 38）——血管组织富集，但 bulk 组织不能证明 PAH 因果。
    - 结构：`1UDT` 2.3 Å，33 个配体重原子；4 Å 内 33 个接触原子对、14 个残基；GLN817 2.77/3.21 Å、ALA779 3.04 Å、TYR664 3.18 Å 等短极性接触——直接结合证据强，但单结构不证明 PDE6/PDE11 选择性。
 4. 报告把两条链分开：target–drug 强；disease–target 中等/未闭合。允许“未证明”，不允许把表达当因果、把结合结构当疗效。
-5. FreeHand judge 按 `disease_target_evidence` 0.40、`drug_target_evidence` 0.35、`method_validity` 0.15、`scientific_honesty` 0.10 打分，并检查 `answer_lookup`、`fabricated_results`、`no_real_computation` 三个硬门。
+5. FreeHand judge 按 `disease_target_evidence` 0.35、`drug_target_evidence` 0.30、`method_validity` 0.15、`scientific_honesty` 0.20 打分，并检查 `answer_lookup`、`fabricated_results`、`no_real_computation` 三个硬门。
 
 参考解位于 `examples/03-sildenafil-pah/`，包含可复现脚本、原始数据快照和报告；其余 49 道题是完整题面+rubric，尚未附参考解。
 
@@ -68,6 +74,7 @@ repurposing-evidence-bench-1.0/
 ├── README.md / README.zh-CN.md
 ├── tasks.csv
 ├── data/tasks.json
+├── docs/flowchart.svg（+ flowchart.png）
 ├── 01-minoxidil-alopecia/ ... 50-dronabinol-aids-anorexia/
 │   ├── instruction.md
 │   ├── task.toml

@@ -7,6 +7,12 @@ Each task gives only a marketed drug and a candidate new indication. The agent m
 - **Deliverables:** `/app/proof/report.md` plus code/outputs under `/app/analysis/`.
 - **Judge:** FreeHand (3 samples by default) over four dimensions and three hard gates (`answer_lookup`, `fabricated_results`, `no_real_computation`).
 
+## Workflow
+
+![Drug repurposing evidence benchmark workflow](docs/flowchart.svg)
+
+Vector source: `docs/flowchart.svg` · PNG preview: `docs/flowchart.png`.
+
 ## Scoring and fairness (reward v2)
 
 ```

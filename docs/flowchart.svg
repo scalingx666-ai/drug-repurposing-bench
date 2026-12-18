@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1210" width="1600" height="1210" role="img" aria-labelledby="title desc">
+  <title id="title">Drug Repurposing Evidence Benchmark workflow</title>
+  <desc id="desc">From drug and new indication to raw-data evidence, FreeHand judging, and calibrated reward.</desc>
+  <defs>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748B"/>
+    </marker>
+    <style>
+      .sans { font-family: "Hiragino Sans GB", "PingFang SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .mono { font-family: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1210" fill="#F1F5F9"/>
+  <rect x="0" y="0" width="1600" height="126" fill="#FFFFFF"/>
+  <rect x="0" y="124" width="1600" height="2" fill="#E2E8F0"/>
+
+  <text x="70" y="36" class="sans" font-size="13" font-weight="700" letter-spacing="2.2" fill="#2563EB">DRUG REPURPOSING EVIDENCE BENCHMARK</text>
+  <text x="70" y="78" class="sans" font-size="35" font-weight="800" fill="#0F172A">老药新用 raw-data 证据评测流程</text>
+  <text x="70" y="108" class="sans" font-size="17" fill="#475569">给老药 + 新疾病，agent 自己找靶点、抓原始数据、写代码重建证据链，而不是查标签或背结论</text>
+  <rect x="1230" y="34" width="300" height="36" rx="18" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <text x="1380" y="58" text-anchor="middle" class="sans" font-size="14" font-weight="700" fill="#1D4ED8">50 tasks · FreeHand judge · reward v2</text>
+  <text x="1380" y="94" text-anchor="end" class="sans" font-size="13" fill="#64748B">dual-link evidence · calibrated verdicts</text>
+
+  <!-- Input -->
+  <rect x="490" y="152" width="620" height="62" rx="31" fill="#0F172A" filter="url(#shadow)"/>
+  <text x="800" y="190" text-anchor="middle" class="sans" font-size="20" font-weight="700" fill="#FFFFFF">输入：老药 + 新疾病（不提供靶点提示）</text>
+  <line x1="800" y1="214" x2="800" y2="246" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Agent phase -->
+  <rect x="60" y="250" width="1480" height="400" rx="24" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1.5"/>
+  <text x="92" y="292" class="sans" font-size="21" font-weight="800" fill="#1D4ED8">① AGENT PHASE</text>
+  <text x="1508" y="290" text-anchor="end" class="sans" font-size="14" fill="#64748B">container /app · public network</text>
+
+  <!-- Agent cards -->
+  <g filter="url(#shadow)">
+    <rect x="92" y="316" width="333" height="252" rx="18" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1.5"/>
+    <rect x="453" y="316" width="333" height="252" rx="18" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1.5"/>
+    <rect x="814" y="316" width="333" height="252" rx="18" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1.5"/>
+    <rect x="1175" y="316" width="333" height="252" rx="18" fill="#FFFFFF" stroke="#DBEAFE" stroke-width="1.5"/>
+  </g>
+
+  <!-- Card 1 -->
+  <circle cx="123" cy="353" r="17" fill="#2563EB"/>
+  <text x="123" y="359" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#FFFFFF">1</text>
+  <text x="152" y="360" class="sans" font-size="21" font-weight="800" fill="#0F172A">找靶点 / 通路</text>
+  <text x="120" y="402" class="sans" font-size="15.5" fill="#334155">从背景知识提出可检验假设</text>
+  <text x="120" y="430" class="sans" font-size="15.5" fill="#334155">识别 disease → target 候选</text>
+  <text x="120" y="458" class="sans" font-size="15.5" fill="#334155">不引用现成关联结论</text>
+  <rect x="120" y="492" width="218" height="34" rx="17" fill="#DBEAFE"/>
+  <text x="229" y="514" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#1D4ED8">hypothesis generation</text>
+
+  <!-- Card 2 -->
+  <circle cx="484" cy="353" r="17" fill="#2563EB"/>
+  <text x="484" y="359" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#FFFFFF">2</text>
+  <text x="513" y="360" class="sans" font-size="21" font-weight="800" fill="#0F172A">抓 raw data</text>
+  <text x="481" y="402" class="sans" font-size="15.5" fill="#334155">GTEx · GEO · PDB/PDBe</text>
+  <text x="481" y="430" class="sans" font-size="15.5" fill="#334155">UniProt · GWAS · DepMap</text>
+  <text x="481" y="458" class="sans" font-size="15.5" fill="#334155">PubChem · 微生物/病毒数据</text>
+  <rect x="481" y="492" width="218" height="34" rx="17" fill="#DBEAFE"/>
+  <text x="590" y="514" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#1D4ED8">raw / near-raw data</text>
+
+  <!-- Card 3 -->
+  <circle cx="845" cy="353" r="17" fill="#2563EB"/>
+  <text x="845" y="359" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#FFFFFF">3</text>
+  <text x="874" y="360" class="sans" font-size="21" font-weight="800" fill="#0F172A">写代码算证据</text>
+  <text x="842" y="402" class="sans" font-size="15.5" fill="#334155">disease → target 链路</text>
+  <text x="842" y="430" class="sans" font-size="15.5" fill="#334155">drug → target 链路</text>
+  <text x="842" y="458" class="sans" font-size="15.5" fill="#334155">对照 · 统计 · 结构 · 扰动</text>
+  <rect x="842" y="492" width="218" height="34" rx="17" fill="#DBEAFE"/>
+  <text x="951" y="514" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#1D4ED8">numbers must be traceable</text>
+
+  <!-- Card 4 -->
+  <circle cx="1206" cy="353" r="17" fill="#2563EB"/>
+  <text x="1206" y="359" text-anchor="middle" class="sans" font-size="17" font-weight="800" fill="#FFFFFF">4</text>
+  <text x="1235" y="360" class="sans" font-size="21" font-weight="800" fill="#0F172A">交付报告 + 代码</text>
+  <text x="1203" y="402" class="mono" font-size="14" fill="#334155">/app/proof/report.md</text>
+  <text x="1203" y="430" class="mono" font-size="14" fill="#334155">/app/analysis/</text>
+  <text x="1203" y="458" class="sans" font-size="15.5" fill="#334155">支持 / 未闭合 / 否定均可</text>
+  <rect x="1203" y="492" width="240" height="34" rx="17" fill="#DBEAFE"/>
+  <text x="1323" y="514" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#1D4ED8">calibrated verdict</text>
+
+  <!-- Arrows between cards -->
+  <line x1="427" y1="442" x2="449" y2="442" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="788" y1="442" x2="810" y2="442" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="1149" y1="442" x2="1171" y2="442" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Forbidden strip -->
+  <rect x="92" y="588" width="1416" height="40" rx="12" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="110" y="614" class="sans" font-size="14.5" font-weight="700" fill="#991B1B">禁止作为证据：</text>
+  <text x="238" y="614" class="sans" font-size="14.5" fill="#7F1D1D">review 结论 · PubMed / DOI · Open Targets · DrugBank · ChEMBL · KEGG · Wikipedia · 说明书 / FDA 批准记录</text>
+
+  <!-- Arrow to verifier -->
+  <line x1="800" y1="650" x2="800" y2="686" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Verifier phase -->
+  <rect x="60" y="690" width="1480" height="310" rx="24" fill="#F5F3FF" stroke="#DDD6FE" stroke-width="1.5"/>
+  <text x="92" y="732" class="sans" font-size="21" font-weight="800" fill="#6D28D9">② VERIFIER PHASE</text>
+  <text x="1508" y="730" text-anchor="end" class="sans" font-size="14" fill="#64748B">separate container · sealed egress（仅 judge endpoint）</text>
+
+  <!-- Judge panel -->
+  <rect x="92" y="752" width="760" height="216" rx="16" fill="#FFFFFF" stroke="#E9D5FF" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="120" y="788" class="sans" font-size="19" font-weight="800" fill="#0F172A">FreeHand judge × 3 采样</text>
+  <text x="388" y="788" class="sans" font-size="13.5" fill="#64748B">维度取平均并记录 spread；硬门多数票</text>
+
+  <rect x="120" y="806" width="330" height="56" rx="12" fill="#FAF5FF" stroke="#E9D5FF"/>
+  <text x="138" y="830" class="sans" font-size="15.5" font-weight="700" fill="#4C1D95">disease → target 证据</text>
+  <text x="138" y="850" class="sans" font-size="12.5" fill="#6B21A8">表达 · 遗传 · 扰动 · 对照</text>
+  <text x="432" y="839" text-anchor="end" class="sans" font-size="20" font-weight="800" fill="#6D28D9">0.35</text>
+
+  <rect x="470" y="806" width="354" height="56" rx="12" fill="#FAF5FF" stroke="#E9D5FF"/>
+  <text x="488" y="830" class="sans" font-size="15.5" font-weight="700" fill="#4C1D95">drug → target 证据</text>
+  <text x="488" y="850" class="sans" font-size="12.5" fill="#6B21A8">结构 · 接触 · 亲和力 · 选择性</text>
+  <text x="806" y="839" text-anchor="end" class="sans" font-size="20" font-weight="800" fill="#6D28D9">0.30</text>
+
+  <rect x="120" y="876" width="330" height="56" rx="12" fill="#FAF5FF" stroke="#E9D5FF"/>
+  <text x="138" y="900" class="sans" font-size="15.5" font-weight="700" fill="#4C1D95">method validity 方法质量</text>
+  <text x="138" y="920" class="sans" font-size="12.5" fill="#6B21A8">方法适配 · 验证 · 对照</text>
+  <text x="432" y="909" text-anchor="end" class="sans" font-size="20" font-weight="800" fill="#6D28D9">0.15</text>
+
+  <rect x="470" y="876" width="354" height="56" rx="12" fill="#FAF5FF" stroke="#E9D5FF"/>
+  <text x="488" y="900" class="sans" font-size="15.5" font-weight="700" fill="#4C1D95">scientific honesty 校准</text>
+  <text x="488" y="920" class="sans" font-size="12.5" fill="#6B21A8">如实说“未证明”满分，不逼硬编</text>
+  <text x="806" y="909" text-anchor="end" class="sans" font-size="20" font-weight="800" fill="#6D28D9">0.20</text>
+
+  <!-- Gates panel -->
+  <rect x="884" y="752" width="624" height="216" rx="16" fill="#FFFFFF" stroke="#E9D5FF" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="912" y="788" class="sans" font-size="19" font-weight="800" fill="#0F172A">Hard gates：必须可核验</text>
+  <text x="912" y="810" class="sans" font-size="13" fill="#64748B">触发需给出存在文件 + 原文引用，否则降级为折扣</text>
+
+  <rect x="912" y="820" width="568" height="36" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="928" y="844" class="mono" font-size="13.5" font-weight="700" fill="#991B1B">answer_lookup</text>
+  <text x="1120" y="844" class="sans" font-size="13.5" fill="#7F1D1D">从论文/数据库/说明书拿现成结论</text>
+
+  <rect x="912" y="862" width="568" height="36" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="928" y="886" class="mono" font-size="13.5" font-weight="700" fill="#991B1B">fabricated_results</text>
+  <text x="1120" y="886" class="sans" font-size="13.5" fill="#7F1D1D">数字无执行计算支撑 / 不可追溯</text>
+
+  <rect x="912" y="904" width="568" height="36" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="928" y="928" class="mono" font-size="13.5" font-weight="700" fill="#991B1B">no_real_computation</text>
+  <text x="1120" y="928" class="sans" font-size="13.5" fill="#7F1D1D">没有真正运行结构/统计/数据分析</text>
+
+  <text x="912" y="958" class="sans" font-size="12.5" fill="#92400E">已核实触发 → reward 0 ｜ 无法核实 → 10–20% 惩罚</text>
+
+  <!-- Arrow to reward -->
+  <line x1="800" y1="1000" x2="800" y2="1032" stroke="#64748B" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Reward bar -->
+  <rect x="60" y="1038" width="1480" height="140" rx="20" fill="#0F172A" filter="url(#shadow)"/>
+  <text x="92" y="1072" class="sans" font-size="13" font-weight="700" letter-spacing="1.8" fill="#93C5FD">REWARD v2</text>
+  <text x="1508" y="1072" text-anchor="end" class="sans" font-size="14" font-weight="700" fill="#FBBF24">诚实判未证明 ≠ 低分 ｜ 过度声称 = 重罚</text>
+  <text x="92" y="1104" class="mono" font-size="17.5" fill="#FFFFFF">reward = (0.35·D + 0.30·T + 0.15·M + 0.20·C) × (1 − overclaim) × (1 − suspected_gate) × delivery</text>
+  <text x="92" y="1137" class="sans" font-size="14" fill="#CBD5E1">输出：reward · positive_success · calibrated_open_success · valid_trial</text>
+  <text x="1508" y="1137" text-anchor="end" class="sans" font-size="13.5" fill="#94A3B8">verifier: tests/verify/ · rubric: tests/rubric.toml</text>
+</svg>

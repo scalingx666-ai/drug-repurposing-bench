@@ -1,0 +1,470 @@
+{
+  "task": "01-sildenafil-pah",
+  "raw_inputs": {
+    "gtex": {
+      "dataset": "GTEx v8",
+      "gene": "PDE5A",
+      "gencodeId": "ENSG00000138735.15",
+      "n_tissues": 54
+    },
+    "pdb": {
+      "id": "1UDT",
+      "source": "PDBe",
+      "resolution_A": 2.3,
+      "protein_chain": "A",
+      "protein_atoms_chain_A": 2542,
+      "ligand_resname": "VIA",
+      "ligand_heavy_atoms": 33
+    }
+  },
+  "gtex_summary": {
+    "focus_tissues": [
+      {
+        "tissue": "Artery_Aorta",
+        "median_tpm": 81.8923,
+        "rank": 1,
+        "percentile_from_top": 100.0
+      },
+      {
+        "tissue": "Artery_Tibial",
+        "median_tpm": 67.0652,
+        "rank": 2,
+        "percentile_from_top": 98.1
+      },
+      {
+        "tissue": "Artery_Coronary",
+        "median_tpm": 44.6208,
+        "rank": 6,
+        "percentile_from_top": 90.7
+      },
+      {
+        "tissue": "Lung",
+        "median_tpm": 18.9066,
+        "rank": 13,
+        "percentile_from_top": 77.8
+      },
+      {
+        "tissue": "Heart_Left_Ventricle",
+        "median_tpm": 1.9626099999999997,
+        "rank": 38,
+        "percentile_from_top": 31.5
+      },
+      {
+        "tissue": "Kidney_Cortex",
+        "median_tpm": 1.8988,
+        "rank": 39,
+        "percentile_from_top": 29.6
+      },
+      {
+        "tissue": "Whole_Blood",
+        "median_tpm": 0.593762,
+        "rank": 52,
+        "percentile_from_top": 5.6
+      },
+      {
+        "tissue": "Liver",
+        "median_tpm": 0.44053000000000003,
+        "rank": 54,
+        "percentile_from_top": 1.9
+      }
+    ],
+    "median_across_tissues_tpm": 4.45424,
+    "top5": [
+      {
+        "tissue": "Artery_Aorta",
+        "median_tpm": 81.8923,
+        "rank": 1,
+        "percentile_from_top": 100.0
+      },
+      {
+        "tissue": "Artery_Tibial",
+        "median_tpm": 67.0652,
+        "rank": 2,
+        "percentile_from_top": 98.1
+      },
+      {
+        "tissue": "Esophagus_Muscularis",
+        "median_tpm": 57.5694,
+        "rank": 3,
+        "percentile_from_top": 96.3
+      },
+      {
+        "tissue": "Esophagus_Gastroesophageal_Junction",
+        "median_tpm": 55.82899999999999,
+        "rank": 4,
+        "percentile_from_top": 94.4
+      },
+      {
+        "tissue": "Colon_Sigmoid",
+        "median_tpm": 49.2185,
+        "rank": 5,
+        "percentile_from_top": 92.6
+      }
+    ]
+  },
+  "structure_summary": {
+    "contact_cutoff_A": 4.0,
+    "ligand_contact_atom_pairs": 33,
+    "unique_contact_residues": 14,
+    "contact_residues_ordered_by_min_distance": [
+      "GLN817",
+      "ALA779",
+      "TYR664",
+      "MET816",
+      "PHE820",
+      "TYR612",
+      "LEU804",
+      "ALA783",
+      "GLY819",
+      "ASN661",
+      "ILE768",
+      "VAL782",
+      "HIS613",
+      "ALA767"
+    ],
+    "polar_contacts_le_3.3A": [
+      {
+        "atom": "OE1 GLN817",
+        "distance_A": 2.77
+      },
+      {
+        "atom": "O ALA779",
+        "distance_A": 3.04
+      },
+      {
+        "atom": "OH TYR664",
+        "distance_A": 3.18
+      },
+      {
+        "atom": "NE2 GLN817",
+        "distance_A": 3.21
+      }
+    ]
+  },
+  "all_tissues": [
+    {
+      "tissue": "Artery_Aorta",
+      "median_tpm": 81.8923,
+      "rank": 1,
+      "percentile_from_top": 100.0
+    },
+    {
+      "tissue": "Artery_Tibial",
+      "median_tpm": 67.0652,
+      "rank": 2,
+      "percentile_from_top": 98.1
+    },
+    {
+      "tissue": "Esophagus_Muscularis",
+      "median_tpm": 57.5694,
+      "rank": 3,
+      "percentile_from_top": 96.3
+    },
+    {
+      "tissue": "Esophagus_Gastroesophageal_Junction",
+      "median_tpm": 55.82899999999999,
+      "rank": 4,
+      "percentile_from_top": 94.4
+    },
+    {
+      "tissue": "Colon_Sigmoid",
+      "median_tpm": 49.2185,
+      "rank": 5,
+      "percentile_from_top": 92.6
+    },
+    {
+      "tissue": "Artery_Coronary",
+      "median_tpm": 44.6208,
+      "rank": 6,
+      "percentile_from_top": 90.7
+    },
+    {
+      "tissue": "Cervix_Ectocervix",
+      "median_tpm": 43.9299,
+      "rank": 7,
+      "percentile_from_top": 88.9
+    },
+    {
+      "tissue": "Cervix_Endocervix",
+      "median_tpm": 26.6504,
+      "rank": 8,
+      "percentile_from_top": 87.0
+    },
+    {
+      "tissue": "Prostate",
+      "median_tpm": 26.647,
+      "rank": 9,
+      "percentile_from_top": 85.2
+    },
+    {
+      "tissue": "Fallopian_Tube",
+      "median_tpm": 22.3949,
+      "rank": 10,
+      "percentile_from_top": 83.3
+    },
+    {
+      "tissue": "Nerve_Tibial",
+      "median_tpm": 19.338,
+      "rank": 11,
+      "percentile_from_top": 81.5
+    },
+    {
+      "tissue": "Vagina",
+      "median_tpm": 19.2858,
+      "rank": 12,
+      "percentile_from_top": 79.6
+    },
+    {
+      "tissue": "Lung",
+      "median_tpm": 18.9066,
+      "rank": 13,
+      "percentile_from_top": 77.8
+    },
+    {
+      "tissue": "Adipose_Subcutaneous",
+      "median_tpm": 18.4361,
+      "rank": 14,
+      "percentile_from_top": 75.9
+    },
+    {
+      "tissue": "Colon_Transverse",
+      "median_tpm": 17.4199,
+      "rank": 15,
+      "percentile_from_top": 74.1
+    },
+    {
+      "tissue": "Bladder",
+      "median_tpm": 16.0092,
+      "rank": 16,
+      "percentile_from_top": 72.2
+    },
+    {
+      "tissue": "Thyroid",
+      "median_tpm": 15.6617,
+      "rank": 17,
+      "percentile_from_top": 70.4
+    },
+    {
+      "tissue": "Breast_Mammary_Tissue",
+      "median_tpm": 11.9848,
+      "rank": 18,
+      "percentile_from_top": 68.5
+    },
+    {
+      "tissue": "Uterus",
+      "median_tpm": 11.3006,
+      "rank": 19,
+      "percentile_from_top": 66.7
+    },
+    {
+      "tissue": "Small_Intestine_Terminal_Ileum",
+      "median_tpm": 8.7093,
+      "rank": 20,
+      "percentile_from_top": 64.8
+    },
+    {
+      "tissue": "Adipose_Visceral_Omentum",
+      "median_tpm": 7.95217,
+      "rank": 21,
+      "percentile_from_top": 63.0
+    },
+    {
+      "tissue": "Testis",
+      "median_tpm": 7.18509,
+      "rank": 22,
+      "percentile_from_top": 61.1
+    },
+    {
+      "tissue": "Skin_Sun_Exposed_Lower_leg",
+      "median_tpm": 5.56635,
+      "rank": 23,
+      "percentile_from_top": 59.3
+    },
+    {
+      "tissue": "Ovary",
+      "median_tpm": 5.4276599999999995,
+      "rank": 24,
+      "percentile_from_top": 57.4
+    },
+    {
+      "tissue": "Minor_Salivary_Gland",
+      "median_tpm": 4.75666,
+      "rank": 25,
+      "percentile_from_top": 55.6
+    },
+    {
+      "tissue": "Esophagus_Mucosa",
+      "median_tpm": 4.5218300000000005,
+      "rank": 26,
+      "percentile_from_top": 53.7
+    },
+    {
+      "tissue": "Stomach",
+      "median_tpm": 4.45424,
+      "rank": 27,
+      "percentile_from_top": 51.9
+    },
+    {
+      "tissue": "Adrenal_Gland",
+      "median_tpm": 4.4193,
+      "rank": 28,
+      "percentile_from_top": 50.0
+    },
+    {
+      "tissue": "Pancreas",
+      "median_tpm": 4.17541,
+      "rank": 29,
+      "percentile_from_top": 48.1
+    },
+    {
+      "tissue": "Pituitary",
+      "median_tpm": 3.72276,
+      "rank": 30,
+      "percentile_from_top": 46.3
+    },
+    {
+      "tissue": "Skin_Not_Sun_Exposed_Suprapubic",
+      "median_tpm": 3.6674800000000003,
+      "rank": 31,
+      "percentile_from_top": 44.4
+    },
+    {
+      "tissue": "Heart_Atrial_Appendage",
+      "median_tpm": 3.38444,
+      "rank": 32,
+      "percentile_from_top": 42.6
+    },
+    {
+      "tissue": "Muscle_Skeletal",
+      "median_tpm": 3.03468,
+      "rank": 33,
+      "percentile_from_top": 40.7
+    },
+    {
+      "tissue": "Kidney_Medulla",
+      "median_tpm": 3.0261099999999996,
+      "rank": 34,
+      "percentile_from_top": 38.9
+    },
+    {
+      "tissue": "Cells_Cultured_fibroblasts",
+      "median_tpm": 2.6642900000000003,
+      "rank": 35,
+      "percentile_from_top": 37.0
+    },
+    {
+      "tissue": "Brain_Cerebellum",
+      "median_tpm": 2.46476,
+      "rank": 36,
+      "percentile_from_top": 35.2
+    },
+    {
+      "tissue": "Spleen",
+      "median_tpm": 2.2386,
+      "rank": 37,
+      "percentile_from_top": 33.3
+    },
+    {
+      "tissue": "Heart_Left_Ventricle",
+      "median_tpm": 1.9626099999999997,
+      "rank": 38,
+      "percentile_from_top": 31.5
+    },
+    {
+      "tissue": "Kidney_Cortex",
+      "median_tpm": 1.8988,
+      "rank": 39,
+      "percentile_from_top": 29.6
+    },
+    {
+      "tissue": "Brain_Hypothalamus",
+      "median_tpm": 1.7276799999999999,
+      "rank": 40,
+      "percentile_from_top": 27.8
+    },
+    {
+      "tissue": "Brain_Cerebellar_Hemisphere",
+      "median_tpm": 1.5080799999999999,
+      "rank": 41,
+      "percentile_from_top": 25.9
+    },
+    {
+      "tissue": "Brain_Substantia_nigra",
+      "median_tpm": 1.3729799999999999,
+      "rank": 42,
+      "percentile_from_top": 24.1
+    },
+    {
+      "tissue": "Brain_Caudate_basal_ganglia",
+      "median_tpm": 1.37099,
+      "rank": 43,
+      "percentile_from_top": 22.2
+    },
+    {
+      "tissue": "Brain_Nucleus_accumbens_basal_ganglia",
+      "median_tpm": 1.16165,
+      "rank": 44,
+      "percentile_from_top": 20.4
+    },
+    {
+      "tissue": "Brain_Putamen_basal_ganglia",
+      "median_tpm": 1.15901,
+      "rank": 45,
+      "percentile_from_top": 18.5
+    },
+    {
+      "tissue": "Brain_Frontal_Cortex_BA9",
+      "median_tpm": 1.1327,
+      "rank": 46,
+      "percentile_from_top": 16.7
+    },
+    {
+      "tissue": "Brain_Cortex",
+      "median_tpm": 1.11753,
+      "rank": 47,
+      "percentile_from_top": 14.8
+    },
+    {
+      "tissue": "Brain_Anterior_cingulate_cortex_BA24",
+      "median_tpm": 1.1074,
+      "rank": 48,
+      "percentile_from_top": 13.0
+    },
+    {
+      "tissue": "Brain_Hippocampus",
+      "median_tpm": 1.09845,
+      "rank": 49,
+      "percentile_from_top": 11.1
+    },
+    {
+      "tissue": "Brain_Amygdala",
+      "median_tpm": 1.06959,
+      "rank": 50,
+      "percentile_from_top": 9.3
+    },
+    {
+      "tissue": "Brain_Spinal_cord_cervical_c-1",
+      "median_tpm": 1.02579,
+      "rank": 51,
+      "percentile_from_top": 7.4
+    },
+    {
+      "tissue": "Whole_Blood",
+      "median_tpm": 0.593762,
+      "rank": 52,
+      "percentile_from_top": 5.6
+    },
+    {
+      "tissue": "Cells_EBV-transformed_lymphocytes",
+      "median_tpm": 0.47075500000000003,
+      "rank": 53,
+      "percentile_from_top": 3.7
+    },
+    {
+      "tissue": "Liver",
+      "median_tpm": 0.44053000000000003,
+      "rank": 54,
+      "percentile_from_top": 1.9
+    }
+  ]
+}

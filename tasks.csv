@@ -1,0 +1,51 @@
+task_id,drug,new_indication,old_indication,target_or_pathway,target_genes
+01-minoxidil-alopecia,Minoxidil,Androgenetic alopecia (male pattern hair loss),Hypertension,ATP-sensitive potassium (KATP) channel opening after SULT1A1-mediated sulfate conjugation,"SULT1A1, KCNJ8, KCNJ11, ABCC9"
+02-finasteride-alopecia,Finasteride,Androgenetic alopecia (male pattern hair loss),Benign prostatic hyperplasia (BPH),"steroid 5-alpha reductase type 2 (SRD5A2) inhibition, lowering DHT",SRD5A2
+03-sildenafil-pah,Sildenafil,Pulmonary arterial hypertension (PAH),Erectile dysfunction (ED),"phosphodiesterase 5A (PDE5A) inhibition, cGMP-mediated vasodilation",PDE5A
+04-tadalafil-pah,Tadalafil,Pulmonary arterial hypertension (PAH),Erectile dysfunction (ED),phosphodiesterase 5A (PDE5A) inhibition,PDE5A
+05-tadalafil-bph,Tadalafil,Benign prostatic hyperplasia (BPH),Erectile dysfunction (ED),phosphodiesterase 5A (PDE5A) inhibition in prostate/bladder/vasculature,PDE5A
+06-colchicine-ascvd,Colchicine,Cardiovascular risk reduction in atherosclerotic cardiovascular disease (ASCVD),Gout flares; familial Mediterranean fever (FMF),microtubule destabilization via tubulin (TUBB) and/or NLRP3 inflammasome inhibition,"TUBB, NLRP3"
+07-bromocriptine-t2d,Bromocriptine,Type 2 diabetes mellitus,Hyperprolactinemia; acromegaly; Parkinson's disease,dopamine D2 receptor (DRD2) agonism with central circadian/hepatic glucose effects,DRD2
+08-colesevelam-t2d,Colesevelam,Type 2 diabetes mellitus,Hypercholesterolemia,non-absorbed bile-acid sequestrant; bile-acid pool → FXR/TGR5 and GLP-1/lipid-glucose pathways,"NR1H4 (FXR), GPBAR1 (TGR5), bile-acid transporters; gut microbiota"
+09-dapagliflozin-hfref,Dapagliflozin,Heart failure with reduced ejection fraction (HFrEF),Type 2 diabetes mellitus,sodium-glucose cotransporter 2 (SLC5A2/SGLT2) inhibition,SLC5A2
+10-empagliflozin-hfref,Empagliflozin,Heart failure with reduced ejection fraction (HFrEF),Type 2 diabetes mellitus,sodium-glucose cotransporter 2 (SLC5A2/SGLT2) inhibition,SLC5A2
+11-icosapent-ethyl-cvd-risk,Icosapent ethyl,Cardiovascular risk reduction in patients with elevated triglycerides on statin therapy,Severe hypertriglyceridemia,EPA ethyl ester lipid/triglyceride-lowering and membrane anti-inflammatory effects; possible FFAR4/GPR120,"FFAR4 (hypothesis), lipid-metabolism genes"
+12-metoprolol-hf,Metoprolol succinate,Heart failure (NYHA class II–III),Hypertension,beta-1 adrenergic receptor (ADRB1) blockade,ADRB1
+13-bupropion-smoking-cessation,Bupropion,Smoking cessation,Major depressive disorder (MDD),norepinephrine-dopamine reuptake inhibition (SLC6A2/SLC6A3) with nicotinic modulation,"SLC6A2, SLC6A3, CHRNA/B"
+14-gabapentin-phn,Gabapentin,Postherpetic neuralgia (PHN),Adjunctive therapy for partial seizures,alpha-2-delta subunit (CACNA2D1) of voltage-gated calcium channels,CACNA2D1
+15-topiramate-migraine-prevention,Topiramate,Migraine prophylaxis,Epilepsy / partial-onset seizures,"multi-target: carbonic anhydrase CA2/CA4, voltage-gated sodium channels, GABA-A and AMPA/kainate receptors","CA2, CA4, SCN1A/2A, GABRA1, GRIK"
+16-lamotrigine-bipolar-maintenance,Lamotrigine,Maintenance treatment of bipolar I disorder,Epilepsy,"voltage-gated sodium channel block (SCN family), use-dependent","SCN1A, SCN2A, SCN1B, SCN2B"
+17-risperidone-bipolar-mania,Risperidone,Acute manic episodes of bipolar I disorder,Schizophrenia,dopamine D2 (DRD2) and serotonin 5-HT2A (HTR2A) antagonism,"DRD2, HTR2A"
+18-risperidone-autism-irritability,Risperidone,Irritability associated with autistic disorder,Schizophrenia,dopamine D2 (DRD2) and serotonin 5-HT2A (HTR2A) antagonism,"DRD2, HTR2A"
+19-quetiapine-bipolar-depression,Quetiapine,Depressive episodes of bipolar disorder,Schizophrenia,D2/5-HT2A antagonism plus H1/alpha-1 effects; norquetiapine contributes NET/SERT inhibition,"DRD2, HTR2A, HRH1, SLC6A2, SLC6A4"
+20-aripiprazole-mdd-adjunct,Aripiprazole,Adjunctive treatment of major depressive disorder,Schizophrenia,"D2 partial agonism, 5-HT2A antagonism and 5-HT1A partial agonism","DRD2, HTR2A, HTR1A"
+21-fluoxetine-pmdd,Fluoxetine,Premenstrual dysphoric disorder (PMDD),Major depressive disorder (MDD),serotonin transporter (SERT/SLC6A4) inhibition,SLC6A4
+22-venlafaxine-gad,Venlafaxine,Generalized anxiety disorder (GAD),Major depressive disorder (MDD),serotonin-norepinephrine reuptake inhibition (SLC6A4/SLC6A2),"SLC6A4, SLC6A2"
+23-clonidine-adhd,Clonidine,Attention-deficit/hyperactivity disorder (ADHD),Hypertension,alpha-2A adrenergic receptor (ADRA2A) agonism,ADRA2A
+24-guanfacine-adhd,Guanfacine,Attention-deficit/hyperactivity disorder (ADHD),Hypertension,alpha-2A adrenergic receptor (ADRA2A) agonism,ADRA2A
+25-modafinil-osa-sleepiness,Modafinil,Excessive daytime sleepiness in obstructive sleep apnea (OSA),Narcolepsy,dopamine transporter (SLC6A3/DAT) inhibition and atypical wake-promoting pathways,SLC6A3
+26-ropinirole-rls,Ropinirole,Restless legs syndrome (RLS),Parkinson's disease,dopamine D2/D3 receptor (DRD2/DRD3) agonism,"DRD2, DRD3"
+27-pramipexole-rls,Pramipexole,Restless legs syndrome (RLS),Parkinson's disease,dopamine D2/D3 receptor (DRD2/DRD3) agonism,"DRD2, DRD3"
+28-clozapine-suicide-risk,Clozapine,Reducing risk of recurrent suicidal behavior in schizophrenia or schizoaffective disorder,Treatment-resistant schizophrenia,"multi-receptor antagonism (D2, 5-HT2A, H1, M1, alpha-1) with active metabolites","DRD2, HTR2A, HRH1, CHRM1, ADRA1A"
+29-olanzapine-bipolar-maintenance,Olanzapine,Long-term maintenance treatment of bipolar I disorder (monotherapy),Schizophrenia,D2/5-HT2A/H1 antagonism,"DRD2, HTR2A, HRH1"
+30-rivastigmine-pdd,Rivastigmine,Mild-to-moderate dementia associated with Parkinson's disease,Mild-to-moderate dementia of the Alzheimer's type,acetylcholinesterase (ACHE) and butyrylcholinesterase (BCHE) inhibition,"ACHE, BCHE"
+31-selegiline-mdd,Selegiline,Major depressive disorder (MDD),Adjunct therapy for Parkinson's disease,monoamine oxidase A/B (MAOA/MAOB) inhibition at transdermal/high exposure,"MAOA, MAOB"
+32-thalidomide-myeloma,Thalidomide,Newly diagnosed multiple myeloma (in combination with dexamethasone),Erythema nodosum leprosum (ENL),cereblon (CRBN) binding leading to IKZF1/IKZF3 degradation in myeloma,"CRBN, IKZF1, IKZF3"
+33-tamoxifen-breast-risk-reduction,Tamoxifen,Risk reduction of invasive breast cancer in high-risk women,Breast cancer (treatment),estrogen receptor alpha (ESR1) modulation; active metabolite 4-hydroxytamoxifen,ESR1
+34-raloxifene-breast-risk-reduction,Raloxifene,Risk reduction of invasive breast cancer in high-risk postmenopausal women,Osteoporosis in postmenopausal women,estrogen receptor alpha (ESR1) modulation,ESR1
+35-hydroxyurea-sickle-cell,Hydroxyurea,Sickle cell disease (reduction of painful crises),Chronic myeloid leukemia (CML),ribonucleotide reductase (RRM2/RRM2B) inhibition and fetal hemoglobin induction,"RRM2, RRM2B, HBG1, HBG2"
+36-tretinoin-apl,Tretinoin,Acute promyelocytic leukemia (APL),Acne vulgaris (topical),retinoic acid receptor alpha (RARA/RXRA) agonism and PML-RARA differentiation,"RARA, RXRA, PML"
+37-mifepristone-cushing-hyperglycemia,Mifepristone,Hyperglycemia associated with Cushing's syndrome,Medical termination of early pregnancy,glucocorticoid receptor (NR3C1) antagonism,NR3C1
+38-methotrexate-ra,Methotrexate,"Severe, active rheumatoid arthritis","Neoplastic diseases (e.g., acute lymphoblastic leukemia)",dihydrofolate reductase (DHFR) inhibition and antifolate/adenosine effects,DHFR
+39-cyclosporine-psoriasis,Cyclosporine,Severe psoriasis,Prophylaxis of organ transplant rejection,cyclophilin A (PPIA) binding and calcineurin (PPP3) inhibition,"PPIA, PPP3CA, PPP3CB"
+40-tacrolimus-atopic-dermatitis,Tacrolimus,Moderate-to-severe atopic dermatitis (topical),Prophylaxis of organ transplant rejection,FKBP12 (FKBP1A) binding and calcineurin inhibition,"FKBP1A, PPP3CA, PPP3CB"
+41-sirolimus-lam,Sirolimus,Lymphangioleiomyomatosis (LAM),Prophylaxis of renal transplant rejection,mTORC1 inhibition via FKBP12 (FKBP1A),"MTOR, FKBP1A, TSC1, TSC2"
+42-rituximab-ra,Rituximab,Moderate-to-severe rheumatoid arthritis,Non-Hodgkin lymphoma (NHL),CD20 (MS4A1) binding and B-cell depletion,MS4A1
+43-rifaximin-hepatic-encephalopathy,Rifaximin,Reduction in risk of overt hepatic encephalopathy recurrence,Travelers' diarrhea,non-absorbed gut antibiotic: bacterial RNA polymerase (rpoB) and microbiome modulation,bacterial rpoB; gut microbiome taxa
+44-tenofovir-hbv,Tenofovir disoproxil fumarate,Chronic hepatitis B,HIV-1 infection,HBV reverse transcriptase inhibition by tenofovir (prodrug TDF),HBV RT/polymerase; host liver uptake/activation genes
+45-ursodiol-pbc,Ursodiol,Primary biliary cholangitis (PBC),Dissolution of radiolucent gallstones,"hydrophilic bile acid: bile-acid homeostasis, FXR/TGR5 and cholangiocyte protection","NR1H4, GPBAR1, SLC10A1, ABCB11"
+46-naltrexone-alcohol-dependence,Naltrexone,Alcohol dependence,Opioid dependence,opioid receptor antagonism (OPRM1/OPRD1/OPRK1),"OPRM1, OPRD1, OPRK1"
+47-buprenorphine-oud,Buprenorphine,Opioid use disorder (OUD),Pain,mu-opioid receptor (OPRM1) partial agonism,OPRM1
+48-bimatoprost-eyelash-hypotrichosis,Bimatoprost,Eyelash hypotrichosis (eyelash growth),Glaucoma / ocular hypertension,prostaglandin F receptor (PTGFR) agonism in hair-follicle growth,PTGFR
+49-botulinum-toxin-a-chronic-migraine,Botulinum toxin type A,Chronic migraine prophylaxis,Strabismus; blepharospasm,SNAP25 cleavage after SV2-mediated neuronal uptake; inhibition of vesicular neurotransmitter release,"SNAP25, SV2A, SV2B, SV2C"
+50-dronabinol-aids-anorexia,Dronabinol,Anorexia associated with weight loss in patients with AIDS,Chemotherapy-induced nausea and vomiting (CINV),cannabinoid receptor CB1/CB2 (CNR1/CNR2) agonism,"CNR1, CNR2"

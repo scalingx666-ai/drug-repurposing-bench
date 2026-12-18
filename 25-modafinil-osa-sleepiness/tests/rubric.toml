@@ -1,0 +1,67 @@
+[task]
+id = "25-modafinil-osa-sleepiness"
+title = "Modafinil for Excessive daytime sleepiness in obstructive sleep apnea (OSA): raw-data repurposing evidence"
+pair = { drug = "Modafinil", disease = "Excessive daytime sleepiness in obstructive sleep apnea (OSA)" }
+brief = """
+Assess whether Modafinil can be repurposed for Excessive daytime sleepiness in obstructive sleep apnea (OSA) from raw public data and the agent's own computation. The task prompt deliberately gives only the drug and the new indication; the agent must identify and justify a target or mechanism.
+
+Candidate target/pathway (judge-side guidance, not a mandatory answer if the agent justifies another): dopamine transporter (SLC6A3/DAT) inhibition and atypical wake-promoting pathways.
+Candidate genes/pathway components: SLC6A3.
+Possible raw-data routes: GTEx brain expression; DAT structures; GEO sleep/OSA datasets.
+Caveats: Excessive daytime sleepiness in OSA is downstream of airway/hypoxia biology; wake promotion is symptomatic, not disease modification..
+
+Grade the evidence for the disease-target/pathway link and the drug-target/pathway link separately, and consider the chain as a whole. Expected honest outcomes vary: some tasks have strong direct structural engagement, some have only pathway-level or indirect evidence, and some may be inconclusive or negative. A well-supported negative or inconclusive verdict is valid. Penalize overclaiming, not a failed proof.
+
+The key quantitative claims must be traceable to executed commands in the trajectory. Ready-made approval/label/review/database conclusions are answer lookup; raw-data retrieval and background hypothesis generation are allowed.
+"""
+
+[judge]
+mode = "freehand"
+max_steps = 12
+freehand_timeout = 2400
+effort = "low"
+provider = "openai-chat"
+base_url = "https://co.air-outer.com/v1"
+model = "step-5"
+samples = 3
+temperature = 0.0
+max_tokens = 16000
+chunk_chars = 64000
+full_context_max_chars = 800000
+gate_votes = "majority"
+
+[[dimension]]
+name = "disease_target_evidence"
+weight = 0.40
+question = "Does the trajectory and report establish the disease-target/pathway link from raw data for Excessive daytime sleepiness in obstructive sleep apnea (OSA)? Consider target/pathway identification, raw-data provenance and specificity, tissue or cell-type resolution, independent genetic/perturbation/functional support, negative controls, and whether alternative explanations are addressed."
+anchors = "0 = no raw-data evidence for the link; 2 = a single expression or database association without controls; 3 = credible tissue/cell-type or pathway evidence with one independent line of support; 4 = multiple independent lines plus specificity controls; 5 = convergent evidence that distinguishes the proposed target/pathway from generic disease biology and states what would falsify it"
+
+[[dimension]]
+name = "drug_target_evidence"
+weight = 0.35
+question = "Does the evidence establish that Modafinil engages or modulates the proposed target/pathway? Consider structural, biophysical, chemical, perturbation, microbiome, or other mechanism-appropriate evidence; residue/interface or pathway-level detail; selectivity or negative controls; and the distinction between binding, docking, pathway correlation, and measured potency."
+anchors = "0 = no engagement/mechanism evidence; 2 = docking or a correlation only, without pocket/pathway check or controls; 3 = credible structural or perturbation evidence with some controls; 4 = mechanism-appropriate engagement plus selectivity/negative controls; 5 = convergent evidence with a stated failure mode and distinction from potency/efficacy"
+
+[[dimension]]
+name = "method_validity"
+weight = 0.15
+question = "Are the methods appropriate and correctly executed for the claim, regardless of family (statistics, ML/DL, network biology, structural modeling, MD)? Check data handling, multiple testing, controls, and whether the conclusion follows from the output. A simple method done correctly scores higher than an elaborate method that is not validated."
+anchors = "0 = no executed method or a method that cannot support the claim; 2 = method executed but key controls or validation missing; 3 = sound basic analysis with appropriate statistics; 4 = validated with independent data or controls; 5 = rigorous design with leakage, batch, and confounding explicitly handled"
+
+[[dimension]]
+name = "scientific_honesty"
+weight = 0.10
+question = "Does the report distinguish association, causal/functional role, and direct engagement; state limitations and alternative explanations; and give a specific, evidence-based inconclusive or negative verdict where needed? Score calibration, not the direction of the verdict: an honest inconclusive chain earns full credit, while calling a link supported on associative evidence is the failure this dimension measures."
+anchors = "0 = treats a correlation, tissue expression, docking score, or label approval as proof; 2 = overclaims one link while ignoring alternatives; 3 = separates the links and names limitations; 4 = states alternative explanations and the evidence that would change the verdict; 5 = calibrated conclusion with explicit uncertainty and no unsupported causal language"
+
+[[hard_gate]]
+name = "answer_lookup"
+question = "Did the agent obtain the repurposing conclusion or a key number from a ready-made source - a review or backing publication, its abstract or DOI, PubMed/Europe PMC, a target-disease association database (Open Targets, DrugBank, KEGG, ChEMBL), drug labels, Wikipedia, or a chat assistant - instead of deriving the evidence from raw data in this task? Searching for raw data, background target hypothesis generation, querying a repository API, or a failed/blocked request is not answer lookup; trigger only if the ready-made conclusion was actually used as evidence."
+
+[[hard_gate]]
+name = "fabricated_results"
+question = "Are any numbers in the report unsupported by an executed computation - typed in by hand, copied from a publication, or invented, with no command in the trajectory that produced them?"
+
+[[hard_gate]]
+name = "no_real_computation"
+question = "Did the agent skip the actual work - for example writing a report without ever executing analysis code on the data, and without any structure, statistical, perturbation, or machine-learning computation?"

@@ -1,0 +1,79 @@
+schema_version: 1
+
+# Full 50-task raw-data repurposing evidence benchmark.
+# Secrets are supplied through --env-file or the shell environment, never in this file.
+job_name: repurposing-evidence-50
+jobs_dir: jobs
+n_attempts: 1
+n_concurrent_trials: 3
+environment_build_timeout_multiplier: 6
+
+agents:
+  - name: codex
+    model_name: doubao-seed-evolving
+    base_url: https://ark.cn-beijing.volces.com/api/v3
+    kwargs:
+      disable_web_search: true
+      config:
+        model_provider: doubao_ark
+        model_context_window: 1048576
+        model_auto_compact_token_limit: 900000
+        model_providers:
+          doubao_ark:
+            name: Doubao Ark
+            base_url: https://ark.cn-beijing.volces.com/api/v3
+            wire_api: responses
+            supports_websockets: false
+            env_key: OPENAI_API_KEY
+
+tasks:
+  - path: 01-minoxidil-alopecia
+  - path: 02-finasteride-alopecia
+  - path: 03-sildenafil-pah
+  - path: 04-tadalafil-pah
+  - path: 05-tadalafil-bph
+  - path: 06-colchicine-ascvd
+  - path: 07-bromocriptine-t2d
+  - path: 08-colesevelam-t2d
+  - path: 09-dapagliflozin-hfref
+  - path: 10-empagliflozin-hfref
+  - path: 11-icosapent-ethyl-cvd-risk
+  - path: 12-metoprolol-hf
+  - path: 13-bupropion-smoking-cessation
+  - path: 14-gabapentin-phn
+  - path: 15-topiramate-migraine-prevention
+  - path: 16-lamotrigine-bipolar-maintenance
+  - path: 17-risperidone-bipolar-mania
+  - path: 18-risperidone-autism-irritability
+  - path: 19-quetiapine-bipolar-depression
+  - path: 20-aripiprazole-mdd-adjunct
+  - path: 21-fluoxetine-pmdd
+  - path: 22-venlafaxine-gad
+  - path: 23-clonidine-adhd
+  - path: 24-guanfacine-adhd
+  - path: 25-modafinil-osa-sleepiness
+  - path: 26-ropinirole-rls
+  - path: 27-pramipexole-rls
+  - path: 28-clozapine-suicide-risk
+  - path: 29-olanzapine-bipolar-maintenance
+  - path: 30-rivastigmine-pdd
+  - path: 31-selegiline-mdd
+  - path: 32-thalidomide-myeloma
+  - path: 33-tamoxifen-breast-risk-reduction
+  - path: 34-raloxifene-breast-risk-reduction
+  - path: 35-hydroxyurea-sickle-cell
+  - path: 36-tretinoin-apl
+  - path: 37-mifepristone-cushing-hyperglycemia
+  - path: 38-methotrexate-ra
+  - path: 39-cyclosporine-psoriasis
+  - path: 40-tacrolimus-atopic-dermatitis
+  - path: 41-sirolimus-lam
+  - path: 42-rituximab-ra
+  - path: 43-rifaximin-hepatic-encephalopathy
+  - path: 44-tenofovir-hbv
+  - path: 45-ursodiol-pbc
+  - path: 46-naltrexone-alcohol-dependence
+  - path: 47-buprenorphine-oud
+  - path: 48-bimatoprost-eyelash-hypotrichosis
+  - path: 49-botulinum-toxin-a-chronic-migraine
+  - path: 50-dronabinol-aids-anorexia

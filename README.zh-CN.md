@@ -7,6 +7,8 @@
 - **输出**：`/app/proof/report.md` + `/app/analysis/` 代码与中间结果。
 - **评分**：FreeHand judge（默认 3 次采样），两链证据 + 方法 + 校准四维，外加三个硬门；详见下文“评分与公平性”。
 
+> **评测进行中。** 当前正在对多个主流大模型和 agent harness 运行本 benchmark，评测结果将在完成后公布。
+
 ## 流程图
 
 ![老药新用 raw-data 证据评测流程](docs/flowchart.zh-CN.svg)
@@ -106,4 +108,4 @@ harbor run -c bench/all-50.job.yaml --env-file .env -y
 
 ## 版本说明
 
-上一版 `repurposing-bench-1.0` 的 FDA 审批日期/申请号审计任务已删除；原 50 条事件只作为候选池，重构为本题库。`results/` 目前没有真实模型 rollout，不包含编造的分数。FreeHand verifier 结构改编自 [frontier-life-science-1.0](https://github.com/scalingx666-ai/frontier-life-science-1.0)（FreeHand 0.1.5）。
+上一版 `repurposing-bench-1.0` 的 FDA 审批日期/申请号审计任务已删除；原 50 条事件只作为候选池，重构为本题库。`results/` 目前尚未公布模型分数，针对多个主流大模型和 agent harness 的评测正在进行中，结果将后续公布。FreeHand verifier 结构改编自 [frontier-life-science-1.0](https://github.com/scalingx666-ai/frontier-life-science-1.0)（FreeHand 0.1.5）。

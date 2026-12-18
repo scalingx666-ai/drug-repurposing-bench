@@ -7,6 +7,8 @@ Each task gives only a marketed drug and a candidate new indication. The agent m
 - **Deliverables:** `/app/proof/report.md` plus code/outputs under `/app/analysis/`.
 - **Judge:** FreeHand (3 samples by default) over four dimensions and three hard gates (`answer_lookup`, `fabricated_results`, `no_real_computation`).
 
+> **Evaluation in progress.** We are currently evaluating this benchmark across major frontier models and agent harnesses. Results will be published once the evaluation completes.
+
 ## Workflow
 
 ![Drug repurposing evidence benchmark workflow](docs/flowchart.en.svg)
@@ -45,4 +47,4 @@ export JUDGE_MODEL=step-5
 harbor run -c bench/all-50.job.yaml --env-file .env -y
 ```
 
-`results/` contains no model rollouts or scores. The previous FDA regulatory-audit version has been removed and replaced by this raw-data benchmark. Verifier structure adapted from Frontier Life Science 1.0 (FreeHand 0.1.5).
+`results/` currently contains no published model scores; evaluation across major models and agent harnesses is in progress, and results will be released later. The previous FDA regulatory-audit version has been removed and replaced by this raw-data benchmark. Verifier structure adapted from Frontier Life Science 1.0 (FreeHand 0.1.5).

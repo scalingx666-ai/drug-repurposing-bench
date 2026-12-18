@@ -9,9 +9,9 @@ Each task gives only a marketed drug and a candidate new indication. The agent m
 
 ## Workflow
 
-![Drug repurposing evidence benchmark workflow](docs/flowchart.svg)
+![Drug repurposing evidence benchmark workflow](docs/flowchart.en.svg)
 
-Vector source: `docs/flowchart.svg` · PNG preview: `docs/flowchart.png`.
+English version: `docs/flowchart.en.svg` / `.png` · Chinese version: `docs/flowchart.zh-CN.svg` / `.png`.
 
 ## Scoring and fairness (reward v2)
 

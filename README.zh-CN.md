@@ -9,9 +9,9 @@
 
 ## 流程图
 
-![老药新用 raw-data 证据评测流程](docs/flowchart.svg)
+![老药新用 raw-data 证据评测流程](docs/flowchart.zh-CN.svg)
 
-（矢量源文件：`docs/flowchart.svg`；PNG 预览：`docs/flowchart.png`）
+（中文版：`docs/flowchart.zh-CN.svg` / `.png`；英文版：`docs/flowchart.en.svg` / `.png`）
 
 ## 一道题的流程
 
@@ -74,7 +74,7 @@ repurposing-evidence-bench-1.0/
 ├── README.md / README.zh-CN.md
 ├── tasks.csv
 ├── data/tasks.json
-├── docs/flowchart.svg（+ flowchart.png）
+├── docs/flowchart.{zh-CN,en}.svg / .png
 ├── 01-minoxidil-alopecia/ ... 50-dronabinol-aids-anorexia/
 │   ├── instruction.md
 │   ├── task.toml
